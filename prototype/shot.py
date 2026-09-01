@@ -44,6 +44,7 @@ SCREENS = {
     "오늘":   TO_RESULT,
     "결정":   TO_RESULT + [".look:nth-child(1) .heart"],
     "기록":   TO_RESULT + ["#tab-calendar"],
+    "내옷":   TO_RESULT + ["#tab-closet"],      # 「내 옷」 탭 (2026-08-18 신설) — 온보딩 옷장 화면과 다르다
 }
 
 def main():
